@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./DB.css">
+</head>
+<style>
+   
+</style>
+<body>
+     <div class="contianer">
+         <div class="setting">
+              <div class="management">
+                   <div class="logo"> <i class="fa-slab fa-regular fa-sun"></i></div>
+                   <div class="projectmanage">
+                     <span class="word1">Project</span><br>
+                     <span class="word2">Management</span>
+                    </div>
+              </div>
+              <div class="feature">
+                  <div class="dashboard" id="first">
+                       <div class="logoDB"> 
+                        <i class="fa-solid fa-signal"></i>
+                       </div>
+                       <div class="DB">Dashboard</div>
+                </div>
+                <div class="visitor" id="first">
+                    <div class="logoVS"><i class="fa-solid fa-users"></i></div>
+                    <div class="VS">Visitor & Buyer</div>
+                </div>
+                <div class="sale" id="first"> 
+                     <div class="logoSale">
+                        <i class="fa-solid fa-paper-plane"></i>
+                     </div>Sales Funnel</div>
+                <div class="roadmap" id="first">
+                    <div class="logomap"><i class="fa-regular fa-map"></i></div>
+                    Roadmap</div>
+                <div class="volume" id="first">
+                    <div class="logoVolume"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+                    Sales Volume</div>
+              </div>
+              
+         </div>
+         <div class="content">
+              <div class="visit" id="second">
+                   <div class="visitor-card item">
+                        <div class="card-header">
+                            <i class="fa-solid fa-users"></i>
+                            <span>Visitor & Buyer</span>
+                        </div>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <div class="label">Visitors</div>
+                                <div class="value">12,450</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="label">Buyers</div>
+                                <div class="value">1,890</div>
+                            </div>
+                        </div>
+                        </div>
+              </div>
+              <div class="salefunnel" id="second">
+                  <div class="funnel-card item">
+                        <div class="card-header">
+                            <i class="fa-solid fa-paper-plane" style="color: #ff9800;"></i>
+                            <span>Sales Funnel</span>
+                        </div>
+                        <div class="funnel-stages">
+                            <div class="stage">
+                                <div class="stage-label">Visitors</div>
+                                <div class="stage-bar" style="--width: 100%;"></div>
+                            </div>
+                            <div class="stage">
+                                <div class="stage-label">Leads</div>
+                                <div class="stage-bar" style="--width: 60%;"></div>
+                            </div>
+                            <div class="stage">
+                                <div class="stage-label">Opportunities</div>
+                                <div class="stage-bar" style="--width: 35%;"></div>
+                            </div>
+                            <div class="stage">
+                                <div class="stage-label">Customers</div>
+                                <div class="stage-bar" style="--width: 20%; background: #4caf50;"></div>
+                            </div>
+                        </div>
+                        </div>
+              </div>
+                 
+              <div class="Roadmap" id="second">
+                <div class="roadmap-card item">
+                    <div class="card-header">
+                        <i class="fa-solid fa-map" style="color: #9c27b0;"></i>
+                        <span>Roadmap</span>
+                    </div>
+                    <div class="roadmap-timeline">
+                        <div class="phase done">
+                        <div class="phase-dot"></div>
+                        <div class="phase-content">
+                            <div class="phase-title">Q1 2025</div>
+                            <div class="phase-desc">User Login & Dashboard</div>
+                        </div>
+                        </div>
+                        <div class="phase current">
+                        <div class="phase-dot"></div>
+                        <div class="phase-content">
+                            <div class="phase-title">Q2 2025</div>
+                            <div class="phase-desc">Sales Funnel Integration</div>
+                        </div>
+                        </div>
+                        <div class="phase future">
+                        <div class="phase-dot"></div>
+                        <div class="phase-content">
+                            <div class="phase-title">Q3 2025</div>
+                            <div class="phase-desc">AI Insights & Reports</div>
+                        </div>
+                        </div>
+                    </div>
+                    </div>
+              </div>
+              <div class="sales_volume" id="second">
+                   <div class="sales-volume-card item">
+                        <div class="card-header">
+                            <i class="fa-solid fa-arrow-trend-up" style="color: #ff5722;"></i>
+                            <span>Sales Volume</span>
+                        </div>
+                        <div class="sales-stats">
+                            <div class="total-sales">$42,850</div>
+                            <div class="period">This month</div>
+                            <div class="trend">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            <span>12.4% vs last month</span>
+                            </div>
+                        </div>
+                        </div>
+              </div>
+              <div class="graph" id="second">
+                <div class="chart-title">Monthly Sales</div>
+                <div class="bar-chart">
+                    <div class="bar-group">
+                    <div class="bar" style="--height: 60%;"></div>
+                    <div class="label">Jan</div>
+                    </div>
+                    <div class="bar-group">
+                    <div class="bar" style="--height: 85%;"></div>
+                    <div class="label">Feb</div>
+                    </div>
+                    <div class="bar-group">
+                    <div class="bar" style="--height: 70%;"></div>
+                    <div class="label">Mar</div>
+                    </div>
+                    <div class="bar-group">
+                    <div class="bar" style="--height: 90%;"></div>
+                    <div class="label">Apr</div>
+                    </div>
+                    <div class="bar-group">
+                    <div class="bar" style="--height: 75%;"></div>
+                    <div class="label">May</div>
+                    </div>
+                    <div class="bar-group">
+                    <div class="bar" style="--height: 100%;"></div>
+                    <div class="label">Jun</div>
+                    </div>
+                </div>
+                </div>
+              <div class="conversion" id="second">
+                <div class="conversion-card">
+                    <div class="card-header">
+                        <i class="fa-solid fa-exchange-alt" style="color: #64b5f6;"></i>
+                        <span>Conversion Rate</span>
+                    </div>
+                    <div class="conversion-stats">
+                        <div class="rate">15.2%</div>
+                        <div class="context">(Visitors → Buyers)</div>
+                        <div class="progress-bg">
+                        <div class="progress-fill" style="width: 15.2%;"></div>
+                        </div>
+                    </div>
+                    </div>
+              </div>
+              <div class="leaderboard" id="second">
+                 <div class="leaderboard-card">
+                    <div class="card-header">
+                        <i class="fa-solid fa-trophy" style="color: #ffc107;"></i>
+                        <span>Leaderboard</span>
+                    </div>
+                    <div class="leader-list">
+                        <div class="leader top1">
+                        <div class="rank">1</div>
+                        <div class="name">Alex Morgan</div>
+                        <div class="score">$12,450</div>
+                        </div>
+                        <div class="leader top2">
+                        <div class="rank">2</div>
+                        <div class="name">Taylor Kim</div>
+                        <div class="score">$10,820</div>
+                        </div>
+                        <div class="leader top3">
+                        <div class="rank">3</div>
+                        <div class="name">Jordan Lee</div>
+                        <div class="score">$9,670</div>
+                        </div>
+                    </div>
+                    </div>
+              </div>
+              <div class="salegraph" id="second">
+                 <div class="sales_volume">
+            <div class="salegraph">
+            <div class="graph-card">
+                <div class="chart-header">
+                <i class="fa-solid fa-chart-line" style="color: #81c784;"></i>
+                <span>Sales Trend</span>
+                </div>
+                <div class="line-chart">
+                <!-- Y-axis labels (optional) -->
+                <div class="y-axis">
+                    <span>$50K</span>
+                    <span>$25K</span>
+                    <span>$0</span>
+                </div>
+                <div class="chart-area">
+                    <div class="line" style="
+                    --points: 
+                        30%,  /* Jan */
+                        40%,  /* Feb */
+                        35%,  /* Mar */
+                        50%,  /* Apr */
+                        45%,  /* May */
+                        60%;  /* Jun */
+                    "></div>
+                    <div class="x-axis">
+                    <span>Jan</span>
+                    <span>Feb</span>
+                    <span>Mar</span>
+                    <span>Apr</span>
+                    <span>May</span>
+                    <span>Jun</span>
+                    </div>
+                </div>
+                </div>
+            </div>
+            </div>
+              </div>
+         </div>
+     </div>
+</body>
+</html>

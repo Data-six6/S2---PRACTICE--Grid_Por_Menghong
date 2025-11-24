@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+     .container{
+         background-color: aqua;
+         margin: auto;
+         width:fit-content;
+         height: auto;
+         display: grid;
+         grid-template-columns: 100px 100px 100px;
+         grid-template-rows: 50px 50px 50px 50px;
+         gap: 10px;
+         padding: 10px;
+         text-align: center;
+     }
+     .box{
+        height: 50px;
+        border-radius: 5px;
+     }
+     .A{
+        background-color: rgb(242, 101, 40);
+        grid-column: 1/span 3;
+     }
+     .boxB{
+        background-color: rgb(90, 90, 169);
+        grid-row: 2/span 2;
+     }
+     .C{
+        background-color: rgb(49, 243, 114);
+     }
+     .D{
+        background-color: rgb(182, 35, 148);
+     }
+     .boxE{
+        background-color: rgb(192, 192, 218);
+        grid-column: 2/span 2;
+     }
+     .boxF{
+        background-color: rgb(113, 113, 209);
+        grid-column: 1/span 3;
+     }
+     
+</style>
+<body>
+     <div class="container">
+         <div class="box A">A</div>
+         <div class="boxB">B</div>
+         <div class="box C">C</div>
+         <div class="box D">D</div>
+         <div class="boxE">E</div>
+         <div class="boxF">F</div>
+     </div>
+    
+</body>
+</html>
